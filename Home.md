@@ -1,6 +1,7 @@
+This is the ~~documentation landfill~~ Wiki for Aster. It's written and/or reviewed by hand, so it stays human-intelligible.
+
 # Table of Contents
 
-- [review guides](#Review-Guides)
 - [decision rationale](#Decision-Rationale)
 - [curated historical knowledge](#Curated-Historical-Knowledge)
 - useful experiment summaries with links to their source revisions.
@@ -8,10 +9,6 @@
 Current source, protocol artifacts, and retained evidence remain in the [Aster repository](https://github.com/defenseunicorns/aster).
 
 ---
-
-# Review Guides
-
-- [Protocol schema alignment review](Protocol-schema-alignment-review) explains how to compare the published protocol and schema with executable wire behavior.
 
 # Decision Rationale
 
