@@ -14,4 +14,4 @@ It's written and/or reviewed by hand, so it stays human-intelligible. Current so
 
 # Useful Experiment Summaries with links to their source revisions
 
-None yet.
+- https://github.com/defenseunicorns/aster/wiki/What-the-networking-lab-was-trying-to-prove
