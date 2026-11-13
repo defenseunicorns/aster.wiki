@@ -4,7 +4,7 @@ It's written and/or reviewed by hand, so it stays human-intelligible. Current so
 
 ---
 
-# Decision Rationale
+# Decision Rationales
 
 - [Test scope and runner retirement](Test-scope-and-runner-retirement) records the testing boundary and the decision to retire dedicated runner self-tests in the PR #162 cleanup.
 
