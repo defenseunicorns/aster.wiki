@@ -1,4 +1,4 @@
-The Aster Wiki holds durable review guidance, decision rationale, and curated historical knowledge. Current source, protocol artifacts, and retained evidence remain in the [Aster repository](https://github.com/defenseunicorns/aster).
+The Aster Wiki holds durable review guidance, decision rationale, curated historical knowledge, and useful experiment summaries with links to their source revisions. Current source, protocol artifacts, and retained evidence remain in the [Aster repository](https://github.com/defenseunicorns/aster).
 
 ## Review guides
 
