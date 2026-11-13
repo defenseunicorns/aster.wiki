@@ -1,12 +1,6 @@
-This is the ~~documentation landfill~~ Wiki for Aster. It's written and/or reviewed by hand, so it stays human-intelligible.
+This is the ~~documentation landfill~~ Wiki for Aster.
 
-# Table of Contents
-
-- [decision rationale](#Decision-Rationale)
-- [curated historical knowledge](#Curated-Historical-Knowledge)
-- useful experiment summaries with links to their source revisions.
-
-Current source, protocol artifacts, and retained evidence remain in the [Aster repository](https://github.com/defenseunicorns/aster).
+It's written and/or reviewed by hand, so it stays human-intelligible. Current source, protocol artifacts, and retained evidence remain in the [Aster repository](https://github.com/defenseunicorns/aster).
 
 ---
 
@@ -17,3 +11,7 @@ Current source, protocol artifacts, and retained evidence remain in the [Aster r
 # Curated Historical Knowledge
 
 [Issue #159](https://github.com/defenseunicorns/aster/issues/159) tracks archive curation: delete obsolete checklists and duplicates, migrate useful historical knowledge with source links, and preserve working references.
+
+# Useful Experiment Summaries with links to their source revisions
+
+None yet.
