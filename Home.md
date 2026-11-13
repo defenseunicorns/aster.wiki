@@ -11,7 +11,6 @@ Current source, protocol artifacts, and retained evidence remain in the [Aster r
 
 # Review Guides
 
-- [Requirements traceability review](Requirements-traceability-review) explains how to inspect baseline provenance, requirement IDs, evidence, and claim boundaries when a maintainer requests a review.
 - [Protocol schema alignment review](Protocol-schema-alignment-review) explains how to compare the published protocol and schema with executable wire behavior.
 
 # Decision Rationale
