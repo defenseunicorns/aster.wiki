@@ -1,6 +1,6 @@
-This is the ~~documentation landfill~~ Wiki for Aster.
+This is the Wiki for Aster.
 
-It's written and/or reviewed by hand, so it stays human-intelligible. Current source, protocol artifacts, and retained evidence remain in the [Aster repository](https://github.com/defenseunicorns/aster).
+It's written and reviewed by hand, so it stays human-intelligible.
 
 ---
 
