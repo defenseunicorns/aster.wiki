@@ -13,7 +13,7 @@
   details are intentionally not retained here.
 - Source digest: Intentionally omitted to prevent correlation with the
   confidential source.
-- Recommendation review: [Recommendation](recommendation.md)
+- Recommendation review: [Recommendation](../recommendation/2026-09-16-anonymous-integration-workflows.md)
 - Requirement authority: **None — advisory feedback only**
 
 ## Authority boundary

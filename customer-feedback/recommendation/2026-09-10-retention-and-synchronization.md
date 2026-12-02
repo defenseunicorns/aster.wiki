@@ -3,7 +3,7 @@
 ## Recommendation review: retention and synchronization feedback
 
 - Feedback ID: `CF-2026-09-10-01`
-- Feedback record: [Feedback](feedback.md)
+- Feedback record: [Feedback](../feedback/2026-09-10-retention-and-synchronization.md)
 - Review date: 2026-09-16
 - Recommendation status: `Proposed`
 - Review owner: Aster product and architecture reviewers

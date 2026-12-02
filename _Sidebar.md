@@ -7,10 +7,15 @@
 
 ## Customer Feedback
 
-- [Retention and Synchronization Feedback](customer-feedback/2026-09-10-retention-and-synchronization/feedback.md)
-- [Retention and Synchronization Recommendation](customer-feedback/2026-09-10-retention-and-synchronization/recommendation.md)
-- [Anonymous Integration Workflows Feedback](customer-feedback/2026-09-16-anonymous-integration-workflows/feedback.md)
-- [Anonymous Integration Workflows Recommendation](customer-feedback/2026-09-16-anonymous-integration-workflows/recommendation.md)
+### Feedback
+
+- [Retention and Synchronization Feedback](customer-feedback/feedback/2026-09-10-retention-and-synchronization.md)
+- [Anonymous Integration Workflows Feedback](customer-feedback/feedback/2026-09-16-anonymous-integration-workflows.md)
+
+### Recommendation
+
+- [Retention and Synchronization Recommendation](customer-feedback/recommendation/2026-09-10-retention-and-synchronization.md)
+- [Anonymous Integration Workflows Recommendation](customer-feedback/recommendation/2026-09-16-anonymous-integration-workflows.md)
 
 ## Templates
 
