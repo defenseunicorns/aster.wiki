@@ -1,6 +1,4 @@
-#
-
-# Anonymous feedback: integration and delivery workflows
+# Feedback for Integration and Delivery Workflows
 
 - Feedback ID: `CF-2026-09-16-01`
 - Feedback date: Not supplied.
@@ -16,21 +14,11 @@
 - Recommendation review: [Recommendation](../recommendation/2026-09-16-anonymous-integration-workflows.md)
 - Requirement authority: **None — advisory feedback only**
 
-## Authority boundary
-
-This document records sanitized feedback. It is not a product requirement,
-roadmap commitment, acceptance criterion, implementation instruction, evidence
-receipt, or release authorization. Aster-authored product analysis is kept in
-the separate recommendation review.
-
 ## Overall takeaway
 
-The feedback describes workflows for reliably moving protected application
-data through intermittently connected nodes. It also emphasizes application-
-facing integration, operational visibility, and efficient node onboarding.
+The feedback describes workflows for reliably moving protected application data through intermittently connected nodes. It also emphasizes application-facing integration, operational visibility, and efficient node onboarding.
 
-No priorities, target release, deployment profile, or acceptance thresholds
-were supplied.
+No priorities, target release, deployment profile, or acceptance thresholds were supplied.
 
 ## Confirmed feedback
 
@@ -43,13 +31,13 @@ were supplied.
 
 ## Context supplied with the feedback
 
-- The downstream application, transformation, and final-system delivery are
-  distinct from moving protected data through the mesh.
-- Transfer completion and downstream deployment or activation are different
-  outcomes.
+- The downstream application, transformation, and final-system delivery are distinct from moving protected data through the mesh.
+- Transfer completion and downstream deployment or activation are different outcomes.
 - The source did not rank these expectations or identify an initial subset.
 
 ## Not confirmed or still unanswered
+
+???: Cut this fluff below?
 
 - Target platforms, node tiers, topology, carriers, and security profile.
 - Artifact sizes, associated-metadata size, update frequency, and whether a
@@ -67,23 +55,3 @@ were supplied.
 - Whether bulk addition means identity provisioning, registration, peering,
   scope membership, policy assignment, or a combination.
 - Integration ownership, decision timing, and user-assigned priority.
-
-## Source boundaries and sanitization
-
-- The source included Aster-authored product implications. They are not treated
-  as customer statements and are addressed only in the separate recommendation.
-- Organization, program, person, document, and external-system names are not
-  retained.
-- Named third-party products, exact file formats, workload labels, and the
-  source's distinctive combination of integration details were generalized to
-  capability categories.
-- Related requests were consolidated so the source's original topic count,
-  ordering, examples, and technology combination are not preserved in this
-  record.
-- The confidential source file is not copied or linked from this package.
-- This record intentionally sacrifices source-level correlation in favor of
-  strict customer anonymity.
-
-## Related feedback
-
-- None recorded.

@@ -1,5 +1,3 @@
-TODO: We could probably cut a lot of fluff from this.
-
 # Feedback for Retention and Synchronization
 
 - Feedback ID: `MHF-2026-09-10-01`
@@ -12,13 +10,6 @@ TODO: We could probably cut a lot of fluff from this.
 - Source snapshot SHA-256: `18ba829c81fd77082847298cdb827292bdc005d19b10ae74d4d722e486ef6fbf`
 - Recommendation review: See Potential-client Recommendation
 - Requirement authority: **None — advisory feedback only**
-
-## Authority boundary
-
-This document records confirmed feedback and its provenance boundary. It is not
-a product requirement, roadmap commitment, acceptance criterion, implementation
-instruction, evidence receipt, or release authorization. Aster-authored product
-analysis is kept in the separate recommendation review.
 
 ## Overall takeaway
 
@@ -46,6 +37,8 @@ Integration blockers, target platforms, timing, and client-assigned priorities r
 
 ## Not confirmed or still unanswered
 
+NOTE: Is this list still relevant? Should we cut this below?
+
 - Integration blockers and required external systems.
 - Target operating systems, device tiers, and available storage.
 - Event rates, payload-size distributions, and data volumes by workload.
@@ -55,13 +48,3 @@ Integration blockers, target platforms, timing, and client-assigned priorities r
 - Whether automated detections include imagery or other large binary content.
 - Whether the higher-capacity participant remains in one scope or crosses an administrative boundary.
 - Decision timing and client-assigned priorities.
-
-## Source boundaries and corrections
-
-- Questions appearing above the source notes' "Lessons" section were discussion prompts, not confirmed feedback.
-- Product implications and roadmap comparisons in the source summary were Aster-authored analysis. They are not repeated here as customer statements.
-- No customer identity is recorded in this package.
-
-## Related feedback
-
-- None recorded.
