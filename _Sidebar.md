@@ -9,15 +9,15 @@
 
 ### Feedback
 
-- [Retention and Synchronization Feedback](customer-feedback/feedback/2026-09-10-retention-and-synchronization.md)
-- [Anonymous Integration Workflows Feedback](customer-feedback/feedback/2026-09-16-anonymous-integration-workflows.md)
+- [Retention and Synchronization Feedback](2026-09-10-retention-and-synchronization-feedback)
+- [Anonymous Integration Workflows Feedback](2026-09-16-anonymous-integration-workflows-feedback)
 
 ### Recommendation
 
-- [Retention and Synchronization Recommendation](customer-feedback/recommendation/2026-09-10-retention-and-synchronization.md)
-- [Anonymous Integration Workflows Recommendation](customer-feedback/recommendation/2026-09-16-anonymous-integration-workflows.md)
+- [Retention and Synchronization Recommendation](2026-09-10-retention-and-synchronization-recommendation)
+- [Anonymous Integration Workflows Recommendation](2026-09-16-anonymous-integration-workflows-recommendation)
 
 ## Templates
 
-- [Mission Hero Feedback](templates/mission-hero-feedback.md)
-- [Mission Hero Recommendation](templates/mission-hero-recommendation.md)
+- [Mission Hero Feedback](mission-hero-feedback)
+- [Mission Hero Recommendation](mission-hero-recommendation)
