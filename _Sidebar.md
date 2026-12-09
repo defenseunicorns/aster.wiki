@@ -3,7 +3,11 @@
 - [Home](Home)
 - [Requirements traceability review](Requirements-traceability-review)
 - [Protocol schema alignment review](Protocol-schema-alignment-review)
+
+## Decisions
+
 - [Test scope and runner retirement](Test-scope-and-runner-retirement)
+- [Decision #47](0047-blob-document-delivery-semantics)
 
 ## Customer Feedback
 
