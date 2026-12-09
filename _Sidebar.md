@@ -7,7 +7,7 @@
 ## Decisions
 
 - [Test scope and runner retirement](Test-scope-and-runner-retirement)
-- [Blob and Document Delivery Semantics](0047-blob-document-delivery-semantics)
+- [Blob and Document Delivery Semantics](blob-and-document-delivery-semantics)
 
 ## Customer Feedback
 
