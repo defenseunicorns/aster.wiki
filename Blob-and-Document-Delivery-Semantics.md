@@ -1,6 +1,6 @@
 # Decision 0047: Define Blob and Document delivery semantics
 
-- Status: proposed
+- Status: accepted
 - Date: 2026-11-23
 - Decision issue: [#191](https://github.com/defenseunicorns/aster/issues/191)
 - Implementation issue: [#200](https://github.com/defenseunicorns/aster/issues/200)
